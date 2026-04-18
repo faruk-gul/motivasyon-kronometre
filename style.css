@@ -1,0 +1,275 @@
+:root {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: #fbf6ea;
+  background: #161b2d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 198, 115, 0.16), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(82, 189, 160, 0.14), transparent 20%),
+    linear-gradient(135deg, #1e1630 0%, #1e3154 48%, #174a50 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+input {
+  width: 100%;
+  margin-top: 0.45rem;
+  padding: 0.95rem 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(251, 246, 234, 0.14);
+  background: rgba(14, 20, 34, 0.62);
+  color: #fffef8;
+}
+
+input:focus {
+  outline: 2px solid rgba(255, 198, 115, 0.4);
+  outline-offset: 2px;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.dashboard {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.left-panel,
+.right-panel {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.left-panel {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 1.2rem;
+  border-right: 1px solid rgba(251, 246, 234, 0.08);
+  background:
+    radial-gradient(circle at top right, rgba(255, 198, 115, 0.12), transparent 30%),
+    linear-gradient(160deg, rgba(18, 16, 31, 0.88), rgba(28, 39, 67, 0.82));
+}
+
+.right-panel {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 1.2rem;
+  background:
+    radial-gradient(circle at bottom left, rgba(82, 189, 160, 0.12), transparent 30%),
+    linear-gradient(160deg, rgba(12, 20, 34, 0.82), rgba(20, 52, 59, 0.84));
+}
+
+.quote-stage,
+.clock-card,
+.creator-card,
+.stopwatch-card {
+  border: 1px solid rgba(251, 246, 234, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 30px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(18px);
+}
+
+.quote-stage {
+  padding: clamp(1.7rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.section-tag,
+.stopwatch-label,
+.clock-label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.76rem;
+  color: #ffc673;
+}
+
+.quote-stage-head h2,
+.creator-card h2,
+.section-heading h2 {
+  margin: 0.45rem 0 0;
+}
+
+.quote-stage-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+}
+
+.quote-stage-head h2 {
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+}
+
+.quote-text {
+  margin: 1rem 0 0;
+  font-size: clamp(2.3rem, 4.8vw, 4.6rem);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  max-width: 11ch;
+  color: #fff9ef;
+}
+
+.quote-note,
+.section-subtitle {
+  color: rgba(251, 246, 234, 0.76);
+}
+
+.clock-card {
+  padding: 1.5rem;
+}
+
+.clock-time {
+  margin-top: 0.55rem;
+  font-size: clamp(3rem, 7vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.clock-date {
+  margin-bottom: 0;
+  color: rgba(251, 246, 234, 0.82);
+}
+
+.creator-card {
+  padding: 1.25rem;
+}
+
+.stopwatch-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.9rem;
+  align-items: end;
+  margin-top: 1rem;
+}
+
+.primary-button,
+.secondary-button,
+.ghost-button {
+  padding: 0.92rem 1.15rem;
+  border-radius: 999px;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #ffc673 0%, #ff8f69 100%);
+  color: #1d2437;
+  font-weight: 800;
+}
+
+.secondary-button {
+  background: rgba(82, 189, 160, 0.14);
+  color: #d7fff3;
+}
+
+.ghost-button {
+  background: rgba(251, 246, 234, 0.08);
+  color: #fbf6ea;
+}
+
+.stopwatch-section {
+  min-height: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+}
+
+.stopwatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stopwatch-card {
+  padding: 1.15rem;
+}
+
+.stopwatch-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: start;
+}
+
+.stopwatch-title {
+  margin: 0.35rem 0 0;
+  font-size: 1.3rem;
+}
+
+.stopwatch-display {
+  margin-top: 1rem;
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.stopwatch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 920px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .left-panel,
+  .right-panel {
+    min-height: auto;
+    padding: 1rem;
+  }
+
+  .left-panel {
+    border-right: 0;
+    border-bottom: 1px solid rgba(251, 246, 234, 0.08);
+  }
+
+  .quote-text {
+    max-width: none;
+  }
+
+  .quote-stage-head {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (max-width: 640px) {
+  .stopwatch-form {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: start;
+  }
+}

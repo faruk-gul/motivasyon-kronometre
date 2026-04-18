@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivasyon Saati</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="dashboard">
+        <div class="left-panel">
+          <section class="quote-stage">
+            <div class="quote-stage-head">
+              <div>
+                <p class="section-tag">Saatlik ilham</p>
+                <h2 id="quote-hour">00:00 sözü</h2>
+              </div>
+              <button id="random-quote-button" class="ghost-button" type="button">
+                Rastgele yenile
+              </button>
+            </div>
+            <blockquote id="hourly-quote" class="quote-text"></blockquote>
+            <p id="quote-note" class="quote-note"></p>
+          </section>
+
+          <section class="clock-card">
+            <p class="clock-label">Şu an</p>
+            <div id="current-time" class="clock-time">00:00</div>
+            <p id="current-date" class="clock-date">Yükleniyor...</p>
+          </section>
+        </div>
+
+        <section class="right-panel">
+          <section class="creator-card">
+            <div>
+              <p class="section-tag">Kronometre oluştur</p>
+              <h2>Kronometre paneli</h2>
+            </div>
+
+            <form id="stopwatch-form" class="stopwatch-form">
+              <label>
+                Kronometre adı
+                <input
+                  id="stopwatch-name"
+                  name="stopwatch-name"
+                  type="text"
+                  maxlength="32"
+                  placeholder="Örnek: Ders 1"
+                />
+              </label>
+              <button type="submit" class="primary-button">Yeni kronometre ekle</button>
+            </form>
+          </section>
+
+          <section class="stopwatch-section">
+            <div class="section-heading">
+              <div>
+                <p class="section-tag">Aktif sayaçlar</p>
+                <h2>Kronometreler</h2>
+              </div>
+              <p class="section-subtitle">Sağ tarafta tüm sayaçlarını aynı anda yönet.</p>
+            </div>
+
+            <div id="stopwatch-list" class="stopwatch-grid"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <template id="stopwatch-template">
+      <article class="stopwatch-card">
+        <div class="stopwatch-top">
+          <div>
+            <p class="stopwatch-label">Kronometre</p>
+            <h3 class="stopwatch-title"></h3>
+          </div>
+          <button class="ghost-button delete-button" type="button">Sil</button>
+        </div>
+
+        <div class="stopwatch-display">00:00:00</div>
+
+        <div class="stopwatch-actions">
+          <button class="primary-button start-button" type="button">Başlat</button>
+          <button class="secondary-button pause-button" type="button">Duraklat</button>
+          <button class="ghost-button reset-button" type="button">Sıfırla</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
